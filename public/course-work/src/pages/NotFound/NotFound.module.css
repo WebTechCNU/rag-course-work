@@ -1,14 +1,15 @@
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-.page{
+
+.page {
     opacity: 0;
-    animation: FadeIn .5s forwards ease-in-out;
+    animation: FadeIn .3s forwards ease-in-out;
 }
 
-.container{
+.container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -18,12 +19,15 @@
     flex-direction: column;
     text-align: center;
 }
-.title{
+
+.title {
+    -webkit-text-stroke: .5px #0f0f0f73;
     text-transform: uppercase;
     font-size: 80px;
     animation: text 3.5s infinite alternate;
 }
-.link{
+
+.link {
     text-decoration: none;
     color: #6fe8ff;
     border: 2px solid #6fe8ff;
@@ -33,17 +37,18 @@
     display: inline-block;
     transition: .5s;
 }
-.link:hover{
+
+.link:hover {
 
     background-color: #6fe8ff;
     color: #0b121a;
     box-shadow: 0 0 10px #2d5f69,
-    0 0 20px #21616e,
-    0 0 40px #2f8799,
-    0 0 80px #133d46;
+        0 0 20px #21616e,
+        0 0 40px #2f8799,
+        0 0 80px #133d46;
 }
 
-.message{
+.message {
     margin-top: 14vh;
     font-size: 20px;
     color: #aaa;
@@ -59,32 +64,35 @@
 
 
 
-@keyframes text{
-    0%{
+@keyframes text {
+    0% {
         color: #fff;
         text-shadow: 0 0 5px #fff,
-        0 0 20px #fff,
-        0 0 40px #0ff,
-        0 0 80px #0ff,
-        0 0 120px #0ff,
-        0 0 200px #0ff;
+            0 0 20px #fff,
+            0 0 40px #0ff,
+            0 0 80px #0ff,
+            0 0 120px #0ff,
+            0 0 200px #0ff;
     }
-    100%{
+
+    100% {
         color: #6fe8ff;
         text-shadow: 0 0 .4px #6fe8ff,
-        0 0 10px #6fe8ff,
-        0 0 20px #6fe8ff,
-        0 0 40px #6fe8ff,
-        0 0 80px #6fe8ff,
-        0 0 120px #6fe8ff;
+            0 0 10px #6fe8ff,
+            0 0 20px #6fe8ff,
+            0 0 40px #6fe8ff,
+            0 0 80px #6fe8ff,
+            0 0 120px #6fe8ff;
     }
-    
+
 }
-@media (max-width: 600px){
-    .title{
+
+@media (max-width: 600px) {
+    .title {
         font-size: 50px;
     }
-    .container{
+
+    .container {
         padding: 0 20px;
         box-sizing: border-box;
         height: 100%;
@@ -94,13 +102,14 @@
 
 @keyframes FadeIn {
 
-    from{
+    from {
         opacity: 0;
         transform: translateY(10px);
     }
-    to{
+
+    to {
         opacity: 1;
         transform: translateY(0);
     }
-    
+
 }

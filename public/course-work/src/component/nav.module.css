@@ -21,16 +21,12 @@ body {
   margin: 0;
   font-family: Inter, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
   color: var(--text);
-  background: radial-gradient(
-      1200px 600px at 80% -10%,
+  background: radial-gradient(1200px 600px at 80% -10%,
       rgba(0, 234, 255, 0.06),
-      transparent 60%
-    ),
-    radial-gradient(
-      900px 500px at 20% 110%,
+      transparent 60%),
+    radial-gradient(900px 500px at 20% 110%,
       rgba(0, 170, 255, 0.06),
-      transparent 60%
-    ),
+      transparent 60%),
     linear-gradient(180deg, #0b1118, #0b121a);
   overflow-x: hidden;
 }
@@ -103,11 +99,9 @@ nav {
   position: relative;
   height: 340px;
   border-radius: 22px;
-  background: radial-gradient(
-      600px 260px at 50% 110%,
+  background: radial-gradient(600px 260px at 50% 110%,
       rgba(0, 234, 255, 0.12),
-      transparent 60%
-    ),
+      transparent 60%),
     linear-gradient(180deg, #0c141e, #0a1017);
   border: 1px solid rgba(255, 255, 255, 0.06);
   box-shadow: inset 0 0 40px rgba(0, 234, 255, 0.04);
@@ -159,22 +153,22 @@ nav {
 }
 
 /* ТУТ ТРЕБА ПОГРАТИСЬ З ІКОНКАМИ  */
-/* .navBtn[data-word="HOME"]::before {
-  mask-image: url("/rag-course-work/public/course-work/public/icons/home.svg");
-} */
+.navBtn[data-word="HOME"]::before {
+  mask-image: url("../icons/home.svg");
+}
 
-/* .navBtn[data-word="ABOUT"]::before {
-  mask-image: url("/icons/about.svg");
+.navBtn[data-word="ABOUT"]::before {
+  mask-image: url("../icons/about.svg");
 }
 
 .navBtn[data-word="CONTACT"]::before {
-  mask-image: url("/icons/contact.svg");
+  mask-image: url("../icons/contact.svg");
 }
 
 .navBtn[data-word="CHAT"]::before {
-  mask-image: url("/icons/chat.svg");
+  mask-image: url("../icons/chat.svg");
 }
 
 .navBtn[data-word="LOGIN"]::before {
-  mask-image: url("/icons/login.svg");
-} */
+  mask-image: url("../icons/login.svg");
+}
