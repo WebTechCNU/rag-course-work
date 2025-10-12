@@ -9,6 +9,39 @@
     animation: FadeIn .5s forwards ease-in-out;
 }
 
+/* Роблю цей кастомний скролБар */
+:global(html, body) {
+    overflow: hidden;
+    scrollbar-width: none;
+}
+
+:global(html::-webkit-scrollbar) {
+    display: none;
+}
+
+/* :global(html) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--neon-soft) var(--panel);
+    scroll-behavior: smooth;
+
+}
+
+:global(html::-webkit-scrollbar) {
+    width: 3px;
+}
+
+:global(html::-webkit-scrollbar-thumb) {
+    background: var(--neon-soft);
+    border-radius: 10px;
+}
+
+:global(html::-webkit-scrollbar-track) {
+    background: var(--panel);
+} */
+
+
+/* -------------- */
+
 @keyframes FadeIn {
 
     from {
