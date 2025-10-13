@@ -5,7 +5,6 @@ export default function Footer() {
     return (
         <footer className={styles.footer}>
             <p>RAG Course Work</p>
-            <section>Main info</section>
         </footer>
     )
 }
