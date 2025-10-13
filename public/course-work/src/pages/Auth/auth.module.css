@@ -4,9 +4,14 @@
     align-items: center;
     justify-content: center;
     min-height: 100vh;
+    animation: FadeIn .5s forwards ease-in-out;
 }
 
 .authContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
     background-color: var(--panel);
     padding: 30px 20px;
     border-radius: 10px;
@@ -30,7 +35,9 @@
     user-select: none;
 }
 
-input {
+input[type="text"],
+input[type="password"],
+input[ type="email"] {
     width: 100%;
     padding: 10px;
     margin-bottom: 15px;
@@ -44,13 +51,17 @@ input {
     transition: box-shadow .4s ease, background-color .4s ease, color .4s ease-in-out;
 }
 
-input:focus {
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[ type="email"]:focus {
     box-shadow: 0 0 8px var(--neon-soft), 0 0 12px var(--neon-soft);
     background-color: var(--input-bg-focus);
     color: var(--text-primary);
 }
 
-input::placeholder {
+input[type="text"]::placeholder,
+input[type="password"]::placeholder,
+input[ type="email"]::placeholder {
     color: #fff;
     opacity: 0.6;
     font-size: 13px;
@@ -93,11 +104,23 @@ button:focus {
 }
 
 .inputText {
-    margin-bottom: 40px;
+    margin: 0;
+    margin-top: 2px;
+    margin-bottom: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .5px;
     color: var(--text-secondary);
+    text-align: left;
+    opacity: .8;
 
 }
 
+.inputText:has(+ input:focus) {
+    color: var(--neon);
+    opacity: 1;
+    transition: color 0.4s ease-in-out, opacity 0.4s ease-in-out;
+}
 
 .link {
     text-decoration: none;
@@ -118,23 +141,39 @@ button:focus {
 
 }
 
+.rememberMe {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    user-select: none;
+    justify-content: flex-start;
+}
+
 #inputText {
     margin-right: 10px;
     color: var(--text-secondary);
-    user-select: none;
     font-size: 14px;
     font-weight: 500;
-    vertical-align: middle;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
 }
 
-input [type="checkbox"] {
-    width: 15px;
-    height: 15px;
-    vertical-align: middle;
+#inputText+input[type="checkbox"] {
+    margin-left: 6px;
+    transform: translateY(1px);
+}
+
+input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
     cursor: pointer;
     accent-color: var(--neon-soft);
-    transition: accent-color 0.4s ease-in-out;
+    transition: accent-color .4s ease-in-out;
 }
+
+
 
 @keyframes TextUnderLine {
     from {
@@ -149,6 +188,19 @@ input [type="checkbox"] {
 
 }
 
+@keyframes FadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
 
 
 

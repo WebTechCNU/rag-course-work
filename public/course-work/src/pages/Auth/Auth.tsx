@@ -16,8 +16,10 @@ export default function Auth() {
                 <input type="password" placeholder='Password' />
                 <span className={styles.inputText}>Confirm Password</span>
                 <input type="password" placeholder='Confirm Password' />
-                <span id={styles.inputText}>Remember me</span>
-                <input type="checkbox" name="RememberMe" />
+                <div className={styles.rememberMe}>
+                    <span id={styles.inputText}>Remember me</span>
+                    <input type="checkbox" name="RememberMe" />
+                </div>
                 <button className={styles.button}>Log in</button>
                 <p className={styles.text}>Don't have an account? <Link to="/register" className={styles.link}>Register</Link></p>
 
