@@ -3,12 +3,12 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 .authContainer {
     background-color: var(--panel);
-    padding: 20px;
+    padding: 30px 20px;
     border-radius: 10px;
     box-shadow: 0 14px 18px rgba(244, 242, 242, 0.1);
     width: 300px;
@@ -17,6 +17,10 @@
 }
 
 .title {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: .2px;
+    text-decoration-color: var(--neon-soft);
     font-size: 16px;
     margin-bottom: 20px;
     color: var(--text-primary);
@@ -36,10 +40,22 @@ input {
     background-color: var(--input-bg);
     color: var(--text-primary);
     font-size: 14px;
+    outline: none;
+    transition: box-shadow .4s ease, background-color .4s ease, color .4s ease-in-out;
+}
+
+input:focus {
+    box-shadow: 0 0 8px var(--neon-soft), 0 0 12px var(--neon-soft);
+    background-color: var(--input-bg-focus);
+    color: var(--text-primary);
 }
 
 input::placeholder {
-    color: var(--text-secondary);
+    color: #fff;
+    opacity: 0.6;
+    font-size: 13px;
+    font-weight: 500;
+    user-select: none
 }
 
 button {
@@ -52,12 +68,28 @@ button {
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+    transition: box-shadow .4s ease, background-color .4s ease, transform .3s ease, color .4s ease-in-out;
 }
 
 button:hover {
     background-color: var(--neon);
     color: black;
+    box-shadow: 0 0 10px var(--neon), 0 0 20px var(--neon), 0 0 30px var(--neon);
+    transform: translateY(-2px)
+}
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: 0 0 6px var(--neon-soft);
+}
+
+button:focus {
+
+    box-shadow: 0 0 8px var(--neon-soft), 0 0 12px var(--neon-soft);
+    outline: none;
+    background-color: var(--neon);
+    color: black;
+    transform: translateY(-1px)
 }
 
 .inputText {
@@ -66,6 +98,7 @@ button:hover {
 
 }
 
+
 .link {
     text-decoration: none;
     color: var(--neon-soft);
@@ -73,10 +106,34 @@ button:hover {
 
 }
 
+.link:focus {
+    outline: none;
+    color: var(--neon);
+
+}
+
 .link:hover {
     color: var(--neon);
     animation: TextUnderLine 0.7s forwards ease-in-out infinite alternate;
 
+}
+
+#inputText {
+    margin-right: 10px;
+    color: var(--text-secondary);
+    user-select: none;
+    font-size: 14px;
+    font-weight: 500;
+    vertical-align: middle;
+}
+
+input [type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+    cursor: pointer;
+    accent-color: var(--neon-soft);
+    transition: accent-color 0.4s ease-in-out;
 }
 
 @keyframes TextUnderLine {
