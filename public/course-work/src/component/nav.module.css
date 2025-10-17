@@ -84,6 +84,21 @@ nav {
   background: #0f1f2c;
 }
 
+.navBtn::before{
+  content: "";
+  width: 24px;
+  height: 47px;
+  background: var(--white);
+  mask-size: contain;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  display: block;
+
+  -webkit-mask-size: contain;
+  -webkit-mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+}
+
 .navBtn:hover::after {
   content: "";
   position: absolute;
@@ -169,6 +184,6 @@ nav {
   mask-image: url("../icons/chat.svg");
 }
 
-.navBtn[data-word="LOGIN"]::before {
+.navBtn[data-word="AUTH"]::before {
   mask-image: url("../icons/login.svg");
 }

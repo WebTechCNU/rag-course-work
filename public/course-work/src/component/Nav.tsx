@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import styles from "./nav.module.css";
-
-const WORDS = ["HOME", "ABOUT", "CONTACT", "CHAT","LOGIN"];
+import { Link } from "react-router-dom";
+const WORDS = ["HOME", "ABOUT", "CONTACT", "CHAT","AUTH"];
 
 const Nav: React.FC = () => {
   const lettersContainerRef = useRef<HTMLDivElement | null>(null);
@@ -110,9 +110,13 @@ const Nav: React.FC = () => {
       <div className={styles.navOuter}>
         <nav aria-label="Main">
           {WORDS.map((w) => (
-            <button key={w} className={styles.navBtn} data-word={w}>
+           <Link 
+           key={w}
+            to={w === "HOME" ? "/" : `/${w.toLowerCase()}`}
+            className={styles.navBtn}
+            data-word={w}>
               <i className="fa-solid fa-house"></i>
-            </button>
+            </Link>
           ))}
         </nav>
       </div>
