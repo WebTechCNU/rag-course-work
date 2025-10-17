@@ -48,6 +48,11 @@
         0 0 80px #133d46;
 }
 
+link:focus {
+
+    outline: none;
+}
+
 .message {
     margin-top: 14vh;
     font-size: 20px;
